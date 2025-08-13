@@ -1,0 +1,280 @@
+{
+  "employees": [
+    {
+      "id": "EMP001",
+      "personalInfo": {
+        "lastName": "Tanaka",
+        "firstName": "Taro",
+        "lastNameKana": "タナカ",
+        "firstNameKana": "タロウ",
+        "email": "tanaka.taro@company.co.jp",
+        "phone": "090-1234-5678",
+        "birthDate": "1985-04-15",
+        "gender": "male",
+        "address": {
+          "postalCode": "100-0001",
+          "prefecture": "Tokyo",
+          "city": "Chiyoda-ku",
+          "detail": "Marunouchi 1-1-1"
+        }
+      },
+      "employment": {
+        "employeeNumber": "001",
+        "hireDate": "2020-04-01",
+        "department": "Sales",
+        "position": "Senior Staff",
+        "employmentType": "Full-time",
+        "salary": {
+          "base": 350000,
+          "allowances": {
+            "housing": 20000,
+            "transport": 15000,
+            "family": 10000
+          }
+        },
+        "workLocation": "Head Office",
+        "manager": "EMP010"
+      },
+      "status": {
+        "isActive": true,
+        "lastLogin": "2024-01-15T09:00:00Z",
+        "createdAt": "2020-03-15T10:00:00Z",
+        "updatedAt": "2024-01-15T09:00:00Z"
+      }
+    },
+    {
+      "id": "EMP002",
+      "personalInfo": {
+        "lastName": "Sato",
+        "firstName": "Hanako",
+        "lastNameKana": "サトウ",
+        "firstNameKana": "ハナコ",
+        "email": "sato.hanako@company.co.jp",
+        "phone": "090-2345-6789",
+        "birthDate": "1990-08-22",
+        "gender": "female",
+        "address": {
+          "postalCode": "150-0001",
+          "prefecture": "Tokyo",
+          "city": "Shibuya-ku",
+          "detail": "Jingumae 1-2-3"
+        }
+      },
+      "employment": {
+        "employeeNumber": "002",
+        "hireDate": "2021-10-01",
+        "department": "Engineering",
+        "position": "Engineer",
+        "employmentType": "Full-time",
+        "salary": {
+          "base": 420000,
+          "allowances": {
+            "housing": 25000,
+            "transport": 12000,
+            "skill": 30000
+          }
+        },
+        "workLocation": "Head Office",
+        "manager": "EMP011"
+      },
+      "status": {
+        "isActive": true,
+        "lastLogin": "2024-01-15T08:30:00Z",
+        "createdAt": "2021-09-20T14:00:00Z",
+        "updatedAt": "2024-01-15T08:30:00Z"
+      }
+    },
+    {
+      "id": "EMP003",
+      "personalInfo": {
+        "lastName": "Suzuki",
+        "firstName": "Jiro",
+        "lastNameKana": "スズキ",
+        "firstNameKana": "ジロウ",
+        "email": "suzuki.jiro@company.co.jp",
+        "phone": "090-3456-7890",
+        "birthDate": "1988-12-03",
+        "gender": "male",
+        "address": {
+          "postalCode": "220-0012",
+          "prefecture": "Kanagawa",
+          "city": "Yokohama Nishi-ku",
+          "detail": "Minato Mirai 2-3-4"
+        }
+      },
+      "employment": {
+        "employeeNumber": "003",
+        "hireDate": "2019-07-15",
+        "department": "HR",
+        "position": "Supervisor",
+        "employmentType": "Full-time",
+        "salary": {
+          "base": 380000,
+          "allowances": {
+            "housing": 22000,
+            "transport": 18000,
+            "management": 15000
+          }
+        },
+        "workLocation": "Yokohama Branch",
+        "manager": "EMP012"
+      },
+      "status": {
+        "isActive": true,
+        "lastLogin": "2024-01-14T17:45:00Z",
+        "createdAt": "2019-07-01T11:00:00Z",
+        "updatedAt": "2024-01-14T17:45:00Z"
+      }
+    },
+    {
+      "id": "EMP004",
+      "personalInfo": {
+        "lastName": "Takahashi",
+        "firstName": "Misaki",
+        "lastNameKana": "タカハシ",
+        "firstNameKana": "ミサキ",
+        "email": "takahashi.misaki@company.co.jp",
+        "phone": "090-4567-8901",
+        "birthDate": "1992-06-18",
+        "gender": "female",
+        "address": {
+          "postalCode": "530-0001",
+          "prefecture": "Osaka",
+          "city": "Osaka Kita-ku",
+          "detail": "Umeda 1-4-5"
+        }
+      },
+      "employment": {
+        "employeeNumber": "004",
+        "hireDate": "2022-04-01",
+        "department": "Marketing",
+        "position": "Assistant",
+        "employmentType": "Contract",
+        "salary": {
+          "base": 280000,
+          "allowances": {
+            "transport": 10000
+          }
+        },
+        "workLocation": "Osaka Branch",
+        "manager": "EMP013"
+      },
+      "status": {
+        "isActive": true,
+        "lastLogin": "2024-01-15T10:15:00Z",
+        "createdAt": "2022-03-25T16:00:00Z",
+        "updatedAt": "2024-01-15T10:15:00Z"
+      }
+    },
+    {
+      "id": "EMP005",
+      "personalInfo": {
+        "lastName": "Yamada",
+        "firstName": "Kenichi",
+        "lastNameKana": "ヤマダ",
+        "firstNameKana": "ケンイチ",
+        "email": "yamada.kenichi@company.co.jp",
+        "phone": "090-5678-9012",
+        "birthDate": "1983-11-12",
+        "gender": "male",
+        "address": {
+          "postalCode": "460-0001",
+          "prefecture": "Aichi",
+          "city": "Nagoya Naka-ku",
+          "detail": "Sakae 3-6-7"
+        }
+      },
+      "employment": {
+        "employeeNumber": "005",
+        "hireDate": "2018-02-20",
+        "department": "Sales",
+        "position": "Manager",
+        "employmentType": "Full-time",
+        "salary": {
+          "base": 480000,
+          "allowances": {
+            "housing": 28000,
+            "transport": 20000,
+            "management": 25000
+          }
+        },
+        "workLocation": "Nagoya Branch",
+        "manager": "EMP014"
+      },
+      "status": {
+        "isActive": false,
+        "lastLogin": "2023-12-28T15:30:00Z",
+        "createdAt": "2018-02-10T09:00:00Z",
+        "updatedAt": "2023-12-28T15:30:00Z"
+      }
+    }
+  ],
+  "departments": [
+    {
+      "id": "DEPT001",
+      "name": "Sales",
+      "manager": "EMP010",
+      "location": "Head Office",
+      "budget": 50000000
+    },
+    {
+      "id": "DEPT002",
+      "name": "Engineering",
+      "manager": "EMP011",
+      "location": "Head Office",
+      "budget": 80000000
+    },
+    {
+      "id": "DEPT003",
+      "name": "HR",
+      "manager": "EMP012",
+      "location": "Head Office",
+      "budget": 30000000
+    },
+    {
+      "id": "DEPT004",
+      "name": "Marketing",
+      "manager": "EMP013",
+      "location": "Head Office",
+      "budget": 60000000
+    }
+  ],
+  "positions": [
+    {
+      "id": "POS001",
+      "title": "Assistant",
+      "level": 1,
+      "baseSalaryRange": { "min": 250000, "max": 300000 }
+    },
+    {
+      "id": "POS002",
+      "title": "Engineer",
+      "level": 2,
+      "baseSalaryRange": { "min": 350000, "max": 500000 }
+    },
+    {
+      "id": "POS003",
+      "title": "Senior Staff",
+      "level": 3,
+      "baseSalaryRange": { "min": 320000, "max": 400000 }
+    },
+    {
+      "id": "POS004",
+      "title": "Supervisor",
+      "level": 4,
+      "baseSalaryRange": { "min": 360000, "max": 450000 }
+    },
+    {
+      "id": "POS005",
+      "title": "Manager",
+      "level": 5,
+      "baseSalaryRange": { "min": 450000, "max": 600000 }
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-15T12:00:00Z",
+    "totalEmployees": 5,
+    "activeEmployees": 4
+  }
+}
